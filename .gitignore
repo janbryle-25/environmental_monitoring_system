@@ -1,0 +1,6 @@
+venv/
+environmental_system/__pycache__/
+*.pyc
+.env
+data_files/data.csv
+.vscode/

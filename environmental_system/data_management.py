@@ -6,7 +6,7 @@ CSV_FOLDER = os.path.join(os.path.dirname(os.path.dirname(__file__)), "data_file
 os.makedirs(CSV_FOLDER, exist_ok=True)  # create folder if missing
 CSV_FILE = os.path.join(CSV_FOLDER, "data.csv")
 
-def append_row(temperature, humidity, weather_desc):
+def append_row(temperature, humidity, weather_desc, weather_type):
     file_exists = os.path.isfile(CSV_FILE)
     timestamp = datetime.now().isoformat()
 
@@ -14,6 +14,11 @@ def append_row(temperature, humidity, weather_desc):
         writer = csv.writer(f)
 
         if not file_exists:
-            writer.writerow(["timestamp","temperature","humidity","weather_description"])
+            writer.writerow(["timestamp","temperature","humidity","weather_description","weather_type"])
         
-        writer.writerow([timestamp,temperature,humidity,weather_desc])
+        writer.writerow([timestamp,temperature,humidity,weather_desc,weather_type])
+
+def load_csv_data():
+    with open(CSV_FILE, "r", newline="") as data:
+        reader = csv.DictReader(data)
+        return [row for row in reader]  # returns a list of dicts

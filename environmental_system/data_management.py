@@ -22,3 +22,19 @@ def load_csv_data():
     with open(CSV_FILE, "r", newline="") as data:
         reader = csv.DictReader(data)
         return [row for row in reader]  # returns a list of dicts
+    
+def parse_data(data):
+    return{
+        "temperature" : data["main"]["temp"],
+        "humidity" : data["main"]["humidity"],
+        "description" : data["weather"][0]["description"],
+        "main" : data["weather"][0]["main"]
+    }
+
+def store_data(parsed_data):
+    append_row(
+        parsed_data["temperature"],
+        parsed_data["humidity"],
+        parsed_data["description"],
+        parsed_data["main"]
+    )

@@ -1,5 +1,7 @@
 import data_management as DM
+import logging
 
+logger = logging.getLogger(__name__)
 weather = {
 
     # Clear
@@ -86,12 +88,12 @@ weather = {
 
 def get_insights(data):
     if not data:
-        return("No available data for insights")
+        logger.warning("Weather data snapshot: No available data for insights")
+        return ("No available data for insights")
     try:
         parsed = DM.parse_data(data)
 
         DM.store_data(parsed)
-
         return{
             "temperature" : parsed["temperature"],
             "humidity" : parsed["humidity"],
@@ -100,10 +102,10 @@ def get_insights(data):
         }
 
     except (KeyError, TypeError) as e:
-        print(f"Exception error: {e}")
+        logger.error(f"Exception error: {e}")
     
 def display_insights(insights):
-    print("Current Conditions:")
+    logger.info("Analyzing Trends.")
     print(f"Temperature: {round(insights['temperature'])}°C")
     print(f"Humidity: {insights['humidity']}%")
     print(f"Weather: {insights['description']}")
@@ -116,20 +118,20 @@ def analyze_trends():
     latest = data[-1]
     prev = data[-2]
 
-    print("Trend Analysis: ")
 
     latest_temp = float(latest["temperature"])
     prev_temp = float(prev["temperature"])
 
-    analyze_temperature(latest_temp=latest_temp, 
+    temperature_result = analyze_temperature(latest_temp=latest_temp, 
                         prev_temp=prev_temp)
 
     latest_humidity = float(latest["humidity"])
     prev_humidity = float(prev["humidity"])
 
-    analyze_humidity(latest_humidity=latest_humidity, 
+    humidity_result =analyze_humidity(latest_humidity=latest_humidity, 
                      prev_humidity=prev_humidity)
 
+    logger.info(f"Temperature : {temperature_result} | Humidity : {humidity_result}")
 
     latest_weather_description =  latest["weather_description"]
     prev_weather_description =  prev["weather_description"]
@@ -148,73 +150,105 @@ def analyze_trends():
     
     analyze_weather_activity(latest_weather_val=latest_weather_val)
         
-
-    latest_time_stamp = latest["time_stamp"] 
+    latest_time_stamp = latest["timestamp"] 
 
     print(f"Severity Index: {latest_weather_val}") 
     print(f"Historical Records: {len(data)} entries")
     print(f"Last Updated: {latest_time_stamp}")
 
+    logger.info(f"Historical Records: {len(data)} entries")
+
+
 
 def analyze_temperature(latest_temp, prev_temp):
+    temp = "" 
     if latest_temp > prev_temp:
-        print("Temperature change detected: increase📈")
+        print("Temperature change detected: increase")
+        temp = "increase"
     elif latest_temp < prev_temp:
-        print("Temperature change detected: decrease📉")
+        print("Temperature change detected: decrease")
+        temp = "decrease"
     else:
         print("Temperature remains the same.")
+        temp = "unchanged"
+    
+    return temp
 
 def analyze_humidity(latest_humidity, prev_humidity):
+    humidity = ""
     if latest_humidity > prev_humidity:
-            print("Humidity change detected: increase📈")
+        print("Humidity change detected: increase")
+        humidity = "increase"
     elif latest_humidity < prev_humidity:
-        print("Humidity change detected: decrease📉")
+        print("Humidity change detected: decrease")
+        humidity = "decrease"
     else:
         print("Humidity remains the same.")
+        humidity = "unchanged"
+    
+    return humidity
         
 def analyze_weather_intensity(latest_weather_type, prev_weather_type, 
                               latest_weather_description, 
                               prev_weather_description, 
                               latest_weather_val, 
                               prev_weather_val ):
-    
+    intensity = ""
+
     if(latest_weather_type == prev_weather_type):
         print(f"Previous Weather: {prev_weather_description}")
         print(f"Latest Weather: {latest_weather_description}")
 
         if(latest_weather_val > prev_weather_val):
             print(f"{latest_weather_type}:  intensity increased")
+            intensity = "increased"
         elif(latest_weather_val < prev_weather_val):
             print(f"{latest_weather_type}: intensity decreased")
+            intensity = "decreased"
         else:
             print(f"{latest_weather_type}: intensity unchanged.")
+            intensity = "unchanged"
 
     else:
-        print(f"Weather state changed: {prev_weather_type} → {latest_weather_type}")
+        print(f"Weather state changed: {prev_weather_type} -> {latest_weather_type}")
         print(f"Previous Weather: {prev_weather_description}")
         print(f"Latest Weather: {latest_weather_description}")
 
         if(latest_weather_val > prev_weather_val):
             print("Transition: higher intensity category.")
+            intensity = "increased"
         elif(latest_weather_val < prev_weather_val):
             print("Transition: lower intensity category.")
+            intensity = "decreased"
         else:
             print("Transition: similar intensity level")
+            intensity = "unchanged"
+    
+    logger.info(f"Weather Trend: {latest_weather_description}({intensity})")
 
 def analyze_weather_activity(latest_weather_val):
+    weather_activity = ""
     if 0 <= latest_weather_val <= 2:
         print("Condition: Low activity")
+        weather_activity = "low"
     elif 3 <= latest_weather_val <= 5:
         print("Condition: Moderate activity")
+        weather_activity = "moderate"
     elif 6 <= latest_weather_val <= 7:
         print("Condition: High activity")
+        weather_activity = "high"
     else:
-         print("Condition: Extreme activity")
+        print("Condition: Extreme activity")
+        weather_activity = "extreme"
+
+    logger.info(f"Weather Activity: {weather_activity}")
 
 def check_alerts():
+    logger.info("Displaying Alerts.")
     data = DM.load_csv_data()
     if not data:
-        return("No available data for alerts")
+        logger.info("No available data for alerts")
+        return None
     latest = data[-1]
 
     temp_latest = float(latest["temperature"])
@@ -242,6 +276,7 @@ def check_alerts():
     if humid_latest > 80:
         alerts.append("High humidity detected")
 
-    
+    logger.info(f"Weather Alerts : {alerts}")
+
     return alerts
     

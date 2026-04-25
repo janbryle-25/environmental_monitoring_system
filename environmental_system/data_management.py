@@ -1,10 +1,13 @@
 import csv
 import os
 from datetime import datetime
+import logging
 
 CSV_FOLDER = os.path.join(os.path.dirname(os.path.dirname(__file__)), "data_files")
 os.makedirs(CSV_FOLDER, exist_ok=True)  # create folder if missing
 CSV_FILE = os.path.join(CSV_FOLDER, "data.csv")
+
+logger = logging.getLogger(__name__)
 
 def append_row(temperature, humidity, weather_desc, weather_type):
     file_exists = os.path.isfile(CSV_FILE)
@@ -17,6 +20,8 @@ def append_row(temperature, humidity, weather_desc, weather_type):
             writer.writerow(["timestamp","temperature","humidity","weather_description","weather_type"])
         
         writer.writerow([timestamp,temperature,humidity,weather_desc,weather_type])
+        logger.info("Data is stored in the database.")
+
 
 def load_csv_data():
     with open(CSV_FILE, "r", newline="") as data:
@@ -38,3 +43,5 @@ def store_data(parsed_data):
         parsed_data["description"],
         parsed_data["main"]
     )
+    
+

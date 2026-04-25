@@ -1,13 +1,20 @@
-import api as API
-import data_analysis as DA
-import data_management as DM
+import time
+from logger import setup_logger
+import logging
+import full_cycle as FC
 
-data = API.get_weather_data()
-insights = DA.get_insights(data)
-DA.display_insights(insights)
-#print(DM.load_csv_data())
-DA.analyze_trends()
-alerts = DA.check_alerts()
-if alerts:
-    for alert in alerts:
-        print(alert)
+
+setup_logger()
+logger = logging.getLogger(__name__)
+
+def main():
+    while True:
+        logger.info("===STARTING A NEW RUN===")
+        try:
+            FC.run_cycle()
+        except Exception as e:
+            logger.error(f"Cycle crashed: {e}")
+        time.sleep(300)
+
+if __name__ == "__main__":
+    main()

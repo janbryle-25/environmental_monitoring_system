@@ -1,0 +1,181 @@
+[2026-04-24 20:29:18,334][INFO][__main__] - ===STARTING A NEW RUN===
+[2026-04-24 20:29:18,334][INFO][full_cycle] - =====RUN START=====
+[2026-04-24 20:29:19,264][INFO][api] - Weather data fetched successfully.
+[2026-04-24 20:29:19,266][INFO][data_management] - Data is stored in the database.
+[2026-04-24 20:29:19,267][INFO][data_analysis] - Analyzing Trends.
+[2026-04-24 20:29:19,271][INFO][data_analysis] - Temperature : increase | Humidity : decrease
+[2026-04-24 20:29:19,272][INFO][data_analysis] - Weather Trend: clear sky(decreased)
+[2026-04-24 20:29:19,272][INFO][data_analysis] - Weather Activity: low
+[2026-04-24 20:29:19,272][ERROR][__main__] - Cycle crashed: 'time_stamp'
+[2026-04-24 20:29:49,273][INFO][__main__] - ===STARTING A NEW RUN===
+[2026-04-24 20:29:49,273][INFO][full_cycle] - =====RUN START=====
+[2026-04-24 20:29:49,978][INFO][api] - Weather data fetched successfully.
+[2026-04-24 20:29:49,982][INFO][data_management] - Data is stored in the database.
+[2026-04-24 20:29:49,982][INFO][data_analysis] - Analyzing Trends.
+[2026-04-24 20:29:49,984][INFO][data_analysis] - Temperature : unchanged | Humidity : unchanged
+[2026-04-24 20:29:49,984][INFO][data_analysis] - Weather Trend: clear sky(unchanged)
+[2026-04-24 20:29:49,985][INFO][data_analysis] - Weather Activity: low
+[2026-04-24 20:29:49,985][ERROR][__main__] - Cycle crashed: 'time_stamp'
+[2026-04-24 20:34:39,129][INFO][__main__] - ===STARTING A NEW RUN===
+[2026-04-24 20:34:39,129][INFO][full_cycle] - =====RUN START=====
+[2026-04-24 20:34:40,040][INFO][api] - Weather data fetched successfully.
+[2026-04-24 20:34:40,042][INFO][data_management] - Data is stored in the database.
+[2026-04-24 20:34:40,042][INFO][data_analysis] - Analyzing Trends.
+[2026-04-24 20:34:40,044][INFO][data_analysis] - Temperature : unchanged | Humidity : unchanged
+[2026-04-24 20:34:40,045][INFO][data_analysis] - Weather Trend: clear sky(unchanged)
+[2026-04-24 20:34:40,045][INFO][data_analysis] - Weather Activity: low
+[2026-04-24 20:34:40,045][ERROR][__main__] - Cycle crashed: 'time_stamp'
+[2026-04-24 20:35:20,477][INFO][__main__] - ===STARTING A NEW RUN===
+[2026-04-24 20:35:20,478][INFO][full_cycle] - =====RUN START=====
+[2026-04-24 20:35:21,198][INFO][api] - Weather data fetched successfully.
+[2026-04-24 20:35:21,215][INFO][data_management] - Data is stored in the database.
+[2026-04-24 20:35:21,216][INFO][data_analysis] - Analyzing Trends.
+[2026-04-24 20:35:21,219][INFO][data_analysis] - Temperature : unchanged | Humidity : unchanged
+[2026-04-24 20:35:21,220][INFO][data_analysis] - Weather Trend: clear sky(unchanged)
+[2026-04-24 20:35:21,220][INFO][data_analysis] - Weather Activity: low
+[2026-04-24 20:35:21,220][ERROR][__main__] - Cycle crashed: 'time_stamp'
+[2026-04-24 20:39:38,732][INFO][__main__] - ===STARTING A NEW RUN===
+[2026-04-24 20:39:38,732][INFO][full_cycle] - =====RUN START=====
+[2026-04-24 20:39:39,132][INFO][api] - Weather data fetched successfully.
+[2026-04-24 20:39:39,133][INFO][data_management] - Data is stored in the database.
+[2026-04-24 20:39:39,134][INFO][data_analysis] - Analyzing Trends.
+[2026-04-24 20:39:39,136][INFO][data_analysis] - Temperature : decrease | Humidity : increase
+[2026-04-24 20:39:39,136][INFO][data_analysis] - Weather Trend: clear sky(unchanged)
+[2026-04-24 20:39:39,136][INFO][data_analysis] - Weather Activity: low
+[2026-04-24 20:39:39,136][ERROR][__main__] - Cycle crashed: 'time_stamp'
+[2026-04-24 20:41:01,520][INFO][__main__] - ===STARTING A NEW RUN===
+[2026-04-24 20:41:01,520][INFO][full_cycle] - =====RUN START=====
+[2026-04-24 20:41:02,016][INFO][api] - Weather data fetched successfully.
+[2026-04-24 20:41:02,017][INFO][data_management] - Data is stored in the database.
+[2026-04-24 20:41:02,018][INFO][data_analysis] - Analyzing Trends.
+[2026-04-24 20:41:02,019][INFO][data_analysis] - Temperature : unchanged | Humidity : unchanged
+[2026-04-24 20:41:02,019][INFO][data_analysis] - Weather Trend: clear sky(unchanged)
+[2026-04-24 20:41:02,020][INFO][data_analysis] - Weather Activity: low
+[2026-04-24 20:41:02,020][ERROR][__main__] - Cycle crashed: 'time_stamp'
+[2026-04-24 20:41:55,597][INFO][__main__] - ===STARTING A NEW RUN===
+[2026-04-24 20:41:55,598][INFO][full_cycle] - =====RUN START=====
+[2026-04-24 20:41:56,199][INFO][api] - Weather data fetched successfully.
+[2026-04-24 20:41:56,201][INFO][data_management] - Data is stored in the database.
+[2026-04-24 20:41:56,201][INFO][data_analysis] - Analyzing Trends.
+[2026-04-24 20:41:56,202][INFO][data_analysis] - Temperature : unchanged | Humidity : unchanged
+[2026-04-24 20:41:56,202][INFO][data_analysis] - Weather Trend: clear sky(unchanged)
+[2026-04-24 20:41:56,203][INFO][data_analysis] - Weather Activity: low
+[2026-04-24 20:41:56,204][INFO][data_analysis] - Historical Records: 55 entries
+[2026-04-24 20:41:56,204][INFO][data_analysis] - Displaying Alerts.
+[2026-04-24 20:41:56,204][INFO][data_analysis] - Weather Alerts : ['Normal weather conditions']
+[2026-04-24 20:41:56,205][INFO][full_cycle] - =====RUN END=====
+[2026-04-24 20:46:56,208][INFO][__main__] - ===STARTING A NEW RUN===
+[2026-04-24 20:46:56,246][INFO][full_cycle] - =====RUN START=====
+[2026-04-24 20:46:56,654][INFO][api] - Weather data fetched successfully.
+[2026-04-24 20:46:56,657][INFO][data_management] - Data is stored in the database.
+[2026-04-24 20:46:56,658][INFO][data_analysis] - Analyzing Trends.
+[2026-04-24 20:46:56,660][INFO][data_analysis] - Temperature : unchanged | Humidity : unchanged
+[2026-04-24 20:46:56,661][INFO][data_analysis] - Weather Trend: clear sky(unchanged)
+[2026-04-24 20:46:56,661][INFO][data_analysis] - Weather Activity: low
+[2026-04-24 20:46:56,661][INFO][data_analysis] - Historical Records: 56 entries
+[2026-04-24 20:46:56,661][INFO][data_analysis] - Displaying Alerts.
+[2026-04-24 20:46:56,662][INFO][data_analysis] - Weather Alerts : ['Normal weather conditions']
+[2026-04-24 20:46:56,662][INFO][full_cycle] - =====RUN END=====
+[2026-04-24 20:51:56,671][INFO][__main__] - ===STARTING A NEW RUN===
+[2026-04-24 20:51:56,676][INFO][full_cycle] - =====RUN START=====
+[2026-04-24 20:51:57,443][INFO][api] - Weather data fetched successfully.
+[2026-04-24 20:51:57,451][INFO][data_management] - Data is stored in the database.
+[2026-04-24 20:51:57,452][INFO][data_analysis] - Analyzing Trends.
+[2026-04-24 20:51:57,459][INFO][data_analysis] - Temperature : unchanged | Humidity : unchanged
+[2026-04-24 20:51:57,459][INFO][data_analysis] - Weather Trend: clear sky(unchanged)
+[2026-04-24 20:51:57,459][INFO][data_analysis] - Weather Activity: low
+[2026-04-24 20:51:57,460][INFO][data_analysis] - Historical Records: 57 entries
+[2026-04-24 20:51:57,460][INFO][data_analysis] - Displaying Alerts.
+[2026-04-24 20:51:57,460][INFO][data_analysis] - Weather Alerts : ['Normal weather conditions']
+[2026-04-24 20:51:57,460][INFO][full_cycle] - =====RUN END=====
+[2026-04-24 21:14:05,707][INFO][__main__] - ===STARTING A NEW RUN===
+[2026-04-24 21:14:05,718][INFO][full_cycle] - =====RUN START=====
+[2026-04-24 21:14:06,749][INFO][api] - Weather data fetched successfully.
+[2026-04-24 21:14:06,751][INFO][data_management] - Data is stored in the database.
+[2026-04-24 21:14:06,752][INFO][data_analysis] - Analyzing Trends.
+[2026-04-24 21:14:06,754][INFO][data_analysis] - Temperature : increase | Humidity : increase
+[2026-04-24 21:14:06,754][INFO][data_analysis] - Weather Trend: clear sky(unchanged)
+[2026-04-24 21:14:06,754][INFO][data_analysis] - Weather Activity: low
+[2026-04-24 21:14:06,754][INFO][data_analysis] - Historical Records: 58 entries
+[2026-04-24 21:14:06,755][INFO][data_analysis] - Displaying Alerts.
+[2026-04-24 21:14:06,755][INFO][data_analysis] - Weather Alerts : ['Normal weather conditions']
+[2026-04-24 21:14:06,756][INFO][full_cycle] - =====RUN END=====
+[2026-04-24 21:19:06,777][INFO][__main__] - ===STARTING A NEW RUN===
+[2026-04-24 21:19:06,787][INFO][full_cycle] - =====RUN START=====
+[2026-04-24 21:19:07,452][INFO][api] - Weather data fetched successfully.
+[2026-04-24 21:19:07,455][INFO][data_management] - Data is stored in the database.
+[2026-04-24 21:19:07,455][INFO][data_analysis] - Analyzing Trends.
+[2026-04-24 21:19:07,458][INFO][data_analysis] - Temperature : unchanged | Humidity : unchanged
+[2026-04-24 21:19:07,459][INFO][data_analysis] - Weather Trend: clear sky(unchanged)
+[2026-04-24 21:19:07,459][INFO][data_analysis] - Weather Activity: low
+[2026-04-24 21:19:07,459][INFO][data_analysis] - Historical Records: 59 entries
+[2026-04-24 21:19:07,459][INFO][data_analysis] - Displaying Alerts.
+[2026-04-24 21:19:07,459][INFO][data_analysis] - Weather Alerts : ['Normal weather conditions']
+[2026-04-24 21:19:07,459][INFO][full_cycle] - =====RUN END=====
+[2026-04-24 21:24:07,482][INFO][__main__] - ===STARTING A NEW RUN===
+[2026-04-24 21:24:07,497][INFO][full_cycle] - =====RUN START=====
+[2026-04-24 21:24:08,014][INFO][api] - Weather data fetched successfully.
+[2026-04-24 21:24:08,017][INFO][data_management] - Data is stored in the database.
+[2026-04-24 21:24:08,017][INFO][data_analysis] - Analyzing Trends.
+[2026-04-24 21:24:08,021][INFO][data_analysis] - Temperature : decrease | Humidity : increase
+[2026-04-24 21:24:08,021][INFO][data_analysis] - Weather Trend: clear sky(unchanged)
+[2026-04-24 21:24:08,021][INFO][data_analysis] - Weather Activity: low
+[2026-04-24 21:24:08,022][INFO][data_analysis] - Historical Records: 60 entries
+[2026-04-24 21:24:08,022][INFO][data_analysis] - Displaying Alerts.
+[2026-04-24 21:24:08,022][INFO][data_analysis] - Weather Alerts : ['Normal weather conditions']
+[2026-04-24 21:24:08,023][INFO][full_cycle] - =====RUN END=====
+[2026-04-24 21:29:08,025][INFO][__main__] - ===STARTING A NEW RUN===
+[2026-04-24 21:29:08,026][INFO][full_cycle] - =====RUN START=====
+[2026-04-24 21:29:08,866][INFO][api] - Weather data fetched successfully.
+[2026-04-24 21:29:08,868][INFO][data_management] - Data is stored in the database.
+[2026-04-24 21:29:08,868][INFO][data_analysis] - Analyzing Trends.
+[2026-04-24 21:29:08,869][INFO][data_analysis] - Temperature : unchanged | Humidity : unchanged
+[2026-04-24 21:29:08,869][INFO][data_analysis] - Weather Trend: clear sky(unchanged)
+[2026-04-24 21:29:08,870][INFO][data_analysis] - Weather Activity: low
+[2026-04-24 21:29:08,870][INFO][data_analysis] - Historical Records: 61 entries
+[2026-04-24 21:29:08,870][INFO][data_analysis] - Displaying Alerts.
+[2026-04-24 21:29:08,870][INFO][data_analysis] - Weather Alerts : ['Normal weather conditions']
+[2026-04-24 21:29:08,870][INFO][full_cycle] - =====RUN END=====
+[2026-04-24 21:34:08,871][INFO][__main__] - ===STARTING A NEW RUN===
+[2026-04-24 21:34:08,871][INFO][full_cycle] - =====RUN START=====
+[2026-04-24 21:34:09,716][INFO][api] - Weather data fetched successfully.
+[2026-04-24 21:34:09,720][INFO][data_management] - Data is stored in the database.
+[2026-04-24 21:34:09,720][INFO][data_analysis] - Analyzing Trends.
+[2026-04-24 21:34:09,723][INFO][data_analysis] - Temperature : decrease | Humidity : unchanged
+[2026-04-24 21:34:09,723][INFO][data_analysis] - Weather Trend: clear sky(unchanged)
+[2026-04-24 21:34:09,723][INFO][data_analysis] - Weather Activity: low
+[2026-04-24 21:34:09,724][INFO][data_analysis] - Historical Records: 62 entries
+[2026-04-24 21:34:09,724][INFO][data_analysis] - Displaying Alerts.
+[2026-04-24 21:34:09,724][INFO][data_analysis] - Weather Alerts : ['Normal weather conditions']
+[2026-04-24 21:34:09,725][INFO][full_cycle] - =====RUN END=====
+[2026-04-24 21:39:09,726][INFO][__main__] - ===STARTING A NEW RUN===
+[2026-04-24 21:39:09,727][INFO][full_cycle] - =====RUN START=====
+[2026-04-24 21:39:09,742][WARNING][api] - Attempt 1 failed: HTTPSConnectionPool(host='api.openweathermap.org', port=443): Max retries exceeded with url: /data/2.5/weather?lat=14.79&lon=120.88&appid=160bbe2eb9fa9d57b80d88b0944878d7&units=metric (Caused by NameResolutionError("HTTPSConnection(host='api.openweathermap.org', port=443): Failed to resolve 'api.openweathermap.org' ([Errno 11001] getaddrinfo failed)"))
+[2026-04-24 21:39:30,749][INFO][api] - Weather data fetched successfully.
+[2026-04-24 21:39:30,750][INFO][data_management] - Data is stored in the database.
+[2026-04-24 21:39:30,751][INFO][data_analysis] - Analyzing Trends.
+[2026-04-24 21:39:30,753][INFO][data_analysis] - Temperature : unchanged | Humidity : unchanged
+[2026-04-24 21:39:30,754][INFO][data_analysis] - Weather Trend: clear sky(unchanged)
+[2026-04-24 21:39:30,754][INFO][data_analysis] - Weather Activity: low
+[2026-04-24 21:39:30,754][INFO][data_analysis] - Historical Records: 63 entries
+[2026-04-24 21:39:30,754][INFO][data_analysis] - Displaying Alerts.
+[2026-04-24 21:39:30,755][INFO][data_analysis] - Weather Alerts : ['Normal weather conditions']
+[2026-04-24 21:39:30,755][INFO][full_cycle] - =====RUN END=====
+[2026-04-24 21:44:30,756][INFO][__main__] - ===STARTING A NEW RUN===
+[2026-04-24 21:44:30,756][INFO][full_cycle] - =====RUN START=====
+[2026-04-24 21:44:30,762][WARNING][api] - Attempt 1 failed: HTTPSConnectionPool(host='api.openweathermap.org', port=443): Max retries exceeded with url: /data/2.5/weather?lat=14.79&lon=120.88&appid=160bbe2eb9fa9d57b80d88b0944878d7&units=metric (Caused by NameResolutionError("HTTPSConnection(host='api.openweathermap.org', port=443): Failed to resolve 'api.openweathermap.org' ([Errno 11001] getaddrinfo failed)"))
+[2026-04-24 21:44:50,772][WARNING][api] - Attempt 2 failed: HTTPSConnectionPool(host='api.openweathermap.org', port=443): Max retries exceeded with url: /data/2.5/weather?lat=14.79&lon=120.88&appid=160bbe2eb9fa9d57b80d88b0944878d7&units=metric (Caused by NameResolutionError("HTTPSConnection(host='api.openweathermap.org', port=443): Failed to resolve 'api.openweathermap.org' ([Errno 11001] getaddrinfo failed)"))
+[2026-04-24 21:45:10,790][WARNING][api] - Attempt 3 failed: HTTPSConnectionPool(host='api.openweathermap.org', port=443): Max retries exceeded with url: /data/2.5/weather?lat=14.79&lon=120.88&appid=160bbe2eb9fa9d57b80d88b0944878d7&units=metric (Caused by NameResolutionError("HTTPSConnection(host='api.openweathermap.org', port=443): Failed to resolve 'api.openweathermap.org' ([Errno 11001] getaddrinfo failed)"))
+[2026-04-24 21:45:30,791][ERROR][__main__] - Cycle crashed: API failed after retries.
+[2026-04-24 21:50:30,792][INFO][__main__] - ===STARTING A NEW RUN===
+[2026-04-24 21:50:30,793][INFO][full_cycle] - =====RUN START=====
+[2026-04-24 21:50:31,184][INFO][api] - Weather data fetched successfully.
+[2026-04-24 21:50:31,187][INFO][data_management] - Data is stored in the database.
+[2026-04-24 21:50:31,189][INFO][data_analysis] - Analyzing Trends.
+[2026-04-24 21:50:31,192][INFO][data_analysis] - Temperature : increase | Humidity : unchanged
+[2026-04-24 21:50:31,192][INFO][data_analysis] - Weather Trend: clear sky(unchanged)
+[2026-04-24 21:50:31,193][INFO][data_analysis] - Weather Activity: low
+[2026-04-24 21:50:31,193][INFO][data_analysis] - Historical Records: 64 entries
+[2026-04-24 21:50:31,193][INFO][data_analysis] - Displaying Alerts.
+[2026-04-24 21:50:31,194][INFO][data_analysis] - Weather Alerts : ['Normal weather conditions']
+[2026-04-24 21:50:31,194][INFO][full_cycle] - =====RUN END=====
